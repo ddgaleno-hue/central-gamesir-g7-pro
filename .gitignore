@@ -1,0 +1,16 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/Firmware/*
+!src-tauri/Firmware/README.md
+*.exe
+*.dll
+*.ufw
+*.rar
+*.zip
+*.msi
+.env
+.vs/
+*.user
+.DS_Store
+Thumbs.db
